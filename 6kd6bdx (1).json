@@ -1,0 +1,467 @@
+{
+    "timestamp":  "19.11.2026 00:00:00",
+    "name":  "Legit",
+    "keybindMenu":  null,
+    "objects":  [
+                    {
+                        "type":  "Toggle",
+                        "idx":  "Aimlock",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "PredictMovement",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "NotifyTarget",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "TeamCheck",
+                        "value":  true
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShotVariation",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "VariationNotify",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "AimToggle",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "AimWallCheck",
+                        "value":  true
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "FovCircle",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "TargetMarker",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "RecoilControl",
+                        "value":  true
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShowWatermark",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShowStatsHud",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "PlayerESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShowHealth",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShowDistance",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "HeadDotESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "HealthBarESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ESPTeamCheck",
+                        "value":  true
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "BoxESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "SkeletonESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "Tracers",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "Highlight",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "RGBMode",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "FakeDick",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "FakeAss",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "FakePussy",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "FakeChest",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "FakeSelf",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "SoundESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "OffScreen",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ToolESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "SafeESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "CrateESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "DealerESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ItemESP",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "AutoInteract",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "BrightWorld",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "WorldNoFog",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "WorldNoAtmosphere",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "WorldNoShadows",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShaderBloom",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShaderBlur",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShaderColor",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShaderSunRays",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShaderDof",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "NoFallDamage",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "NeverMissLockpick",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "DiscordReminder",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "RainbowMode",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShowBows",
+                        "value":  true
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShowHearts",
+                        "value":  true
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ShowParticles",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "ParticleCustomColor",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "LogoRotation",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "OpenSoundToggle",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "CompactTabs",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "MenuKeybindToggle",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Toggle",
+                        "idx":  "BgBlur",
+                        "value":  false
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "PredictionVelocity",
+                        "value":  "16"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "AimRadius",
+                        "value":  "80"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "AimSmoothing",
+                        "value":  "50"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "AimVerticalOffset",
+                        "value":  "0"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "AimMaxDistance",
+                        "value":  "250"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "RecoilAmount",
+                        "value":  "20"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "ESPMaxDistance",
+                        "value":  "2000"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "TextSize",
+                        "value":  "14"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "FillTransparency",
+                        "value":  "0.5"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "RGBSpeed",
+                        "value":  "1"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "SoundEspRange",
+                        "value":  "250"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "SoundEspDuration",
+                        "value":  "2"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "OffScreenSize",
+                        "value":  "16"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "InteractRange",
+                        "value":  "12"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "WorldBrightness",
+                        "value":  "2"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "WorldAmbient",
+                        "value":  "0.4"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "WorldTime",
+                        "value":  "12"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "Gravity",
+                        "value":  "196"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "ParticleAmount",
+                        "value":  "45"
+                    },
+                    {
+                        "type":  "Slider",
+                        "idx":  "ParticleOpacity",
+                        "value":  "25"
+                    },
+                    {
+                        "type":  "Dropdown",
+                        "idx":  "AimPart",
+                        "value":  "UpperTorso",
+                        "multi":  false
+                    },
+                    {
+                        "type":  "Dropdown",
+                        "idx":  "VariationMode",
+                        "value":  "Cycle",
+                        "multi":  false
+                    },
+                    {
+                        "type":  "Dropdown",
+                        "idx":  "AimKey",
+                        "value":  "Right Mouse (hold)",
+                        "multi":  false
+                    },
+                    {
+                        "type":  "Dropdown",
+                        "idx":  "TargetPriority",
+                        "value":  "Crosshair",
+                        "multi":  false
+                    },
+                    {
+                        "type":  "Dropdown",
+                        "idx":  "CoquetteTheme",
+                        "value":  "Crimson Noir",
+                        "multi":  false
+                    },
+                    {
+                        "type":  "Input",
+                        "idx":  "IgnoredUser",
+                        "text":  ""
+                    },
+                    {
+                        "type":  "Input",
+                        "idx":  "WatermarkText",
+                        "text":  ""
+                    },
+                    {
+                        "type":  "Input",
+                        "idx":  "ItemFilter",
+                        "text":  "cash,money,duffel,bag,loot,pile,drop,crate"
+                    },
+                    {
+                        "type":  "Input",
+                        "idx":  "ProfileName",
+                        "text":  "Legit"
+                    },
+                    {
+                        "type":  "Input",
+                        "idx":  "BgImageInput",
+                        "text":  ""
+                    },
+                    {
+                        "type":  "Input",
+                        "idx":  "LoadingLogoInput",
+                        "text":  ""
+                    },
+                    {
+                        "type":  "Input",
+                        "idx":  "OpenSoundId",
+                        "text":  ""
+                    }
+                ]
+}
